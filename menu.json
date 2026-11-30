@@ -1,0 +1,210 @@
+{
+  "restaurant": {
+    "name": "GRILLA",
+    "tagline": "Flame-Grilled Peri Peri, Gourmet Burgers & Loaded Boxes in West Bromwich",
+    "phoneDisplay": "0121 502 5000",
+    "phoneHref": "+441215025000",
+    "address": "2 Jowetts Ln, West Bromwich B71 2RA",
+    "mapsUrl": "https://maps.app.goo.gl/NENCtsXBz3oE69dy5",
+    "hours": {
+      "openHour": 11,
+      "openMinute": 0,
+      "closeHour": 23,
+      "closeMinute": 0,
+      "label": "Open Daily: 11:00 AM – 11:00 PM"
+    },
+    "deliveryFee": 2.50,
+    "minDeliveryOrder": 12.00
+  },
+  "categories": [
+    "All",
+    "Peri Peri Chicken",
+    "Gourmet Burgers",
+    "Wraps & Pittas",
+    "Loaded Boxes",
+    "Sides & Fries",
+    "Drinks & Desserts"
+  ],
+  "items": [
+    {
+      "id": "pp-quarter",
+      "name": "Quarter Peri Peri Chicken",
+      "category": "Peri Peri Chicken",
+      "price": 5.49,
+      "description": "24-hour marinated flame-grilled chicken leg or breast basted in your choice of Lemon & Herb, Mild, Hot, or Extra Hot.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "pp-half",
+      "name": "Half Peri Peri Chicken",
+      "category": "Peri Peri Chicken",
+      "price": 8.49,
+      "description": "Half spring chicken flame-grilled to order with smoky char and signature Grilla basting.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "pp-whole",
+      "name": "Whole Peri Peri Chicken",
+      "category": "Peri Peri Chicken",
+      "price": 14.99,
+      "description": "Full flame-grilled butterfly chicken basted in your chosen spice level. Ideal for sharing.",
+      "tags": ["halal"],
+      "available": true
+    },
+    {
+      "id": "pp-wings",
+      "name": "6 Flame-Grilled Peri Wings",
+      "category": "Peri Peri Chicken",
+      "price": 5.99,
+      "description": "Jumbo chicken wings marinated overnight and charred over open flames.",
+      "tags": ["spicy", "halal"],
+      "available": true
+    },
+    {
+      "id": "bg-classic-smash",
+      "name": "Grilla Double Smash Burger",
+      "category": "Gourmet Burgers",
+      "price": 7.99,
+      "description": "Two smashed halal beef patties, melted American cheese, crispy onions, pickles, and smoky Grilla house sauce on a toasted brioche bun.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "bg-peri-fillet",
+      "name": "Flame-Grilled Peri Fillet Burger",
+      "category": "Gourmet Burgers",
+      "price": 7.49,
+      "description": "Succulent marinated chicken breast fillet, crisp lettuce, tomato, mayo, and melted cheddar in a brioche bun.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "bg-stack",
+      "name": "The Jowetts Lane Tower",
+      "category": "Gourmet Burgers",
+      "price": 9.49,
+      "description": "Smashed beef patty, flame-grilled peri chicken fillet, hash brown, double cheese, jalapenos, and spicy burger sauce.",
+      "tags": ["spicy", "halal"],
+      "available": true
+    },
+    {
+      "id": "bg-veggie",
+      "name": "Grilled Halloumi & Pepper Burger",
+      "category": "Gourmet Burgers",
+      "price": 6.99,
+      "description": "Thick-cut flame-grilled halloumi, roasted red peppers, rocket, and sweet chilli glaze.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "wp-peri",
+      "name": "Peri Peri Chicken Wrap",
+      "category": "Wraps & Pittas",
+      "price": 6.49,
+      "description": "Tender strips of flame-grilled peri chicken, shredded iceberg, red onion, and garlic mayo in a toasted tortilla.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "wp-pitta",
+      "name": "Flame-Grilled Chicken Pitta",
+      "category": "Wraps & Pittas",
+      "price": 6.79,
+      "description": "Warm toasted pitta stuffed with sliced peri chicken breast, crisp salad, and tangy chilli & herb dressing.",
+      "tags": ["halal"],
+      "available": true
+    },
+    {
+      "id": "wp-halloumi",
+      "name": "Peri Halloumi & Falafel Wrap",
+      "category": "Wraps & Pittas",
+      "price": 6.29,
+      "description": "Chargrilled halloumi slices, crispy spiced falafel, hummus, and crunchy slaw.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "bx-loaded-chicken",
+      "name": "Grilla Loaded Chicken Box",
+      "category": "Loaded Boxes",
+      "price": 9.99,
+      "description": "Seasoned peri fries topped with diced flame-grilled chicken, melted cheese sauce, jalapenos, crispy onions, and house drizzle.",
+      "tags": ["popular", "spicy", "halal"],
+      "available": true
+    },
+    {
+      "id": "bx-mixed-platter",
+      "name": "Solo Flame Feast Box",
+      "category": "Loaded Boxes",
+      "price": 11.49,
+      "description": "Quarter peri chicken, 3 peri wings, seasoned fries, spicy rice, and a pot of signature dip.",
+      "tags": ["popular", "halal"],
+      "available": true
+    },
+    {
+      "id": "sd-peri-fries",
+      "name": "Peri Salted Fries",
+      "category": "Sides & Fries",
+      "price": 2.99,
+      "description": "Skin-on golden fries tossed in aromatic peri peri seasoning.",
+      "tags": ["vegetarian", "popular"],
+      "available": true
+    },
+    {
+      "id": "sd-spicy-rice",
+      "name": "Portuguese Spicy Rice",
+      "category": "Sides & Fries",
+      "price": 3.29,
+      "description": "Fluffy long-grain rice cooked with sweet peppers, onions, and mild smoky spices.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "sd-halloumi-sticks",
+      "name": "Grilled Halloumi Sticks (5 pcs)",
+      "category": "Sides & Fries",
+      "price": 4.49,
+      "description": "Chargrilled halloumi fingers served with a sweet chilli dipping pot.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "sd-coleslaw",
+      "name": "Creamy House Coleslaw",
+      "category": "Sides & Fries",
+      "price": 2.49,
+      "description": "Freshly shredded cabbage and carrot in a rich, lightly seasoned mayo dressing.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "dr-cans",
+      "name": "Chilled Soft Drink Can (330ml)",
+      "category": "Drinks & Desserts",
+      "price": 1.50,
+      "description": "Coca-Cola, Diet Coke, Sprite, Fanta Orange, or Rio Tropical.",
+      "tags": ["vegetarian"],
+      "available": true
+    },
+    {
+      "id": "dr-milkshake",
+      "name": "Thick Luxury Milkshake",
+      "category": "Drinks & Desserts",
+      "price": 4.49,
+      "description": "Blended to order with vanilla ice cream: Oreo, Lotus Biscoff, Bueno, or Strawberry.",
+      "tags": ["vegetarian", "popular"],
+      "available": true
+    },
+    {
+      "id": "ds-churros",
+      "name": "Warm Cinnamon Churros & Chocolate Dip",
+      "category": "Drinks & Desserts",
+      "price": 4.99,
+      "description": "Crispy Spanish-style dough sticks dusted in cinnamon sugar with warm Belgian chocolate sauce.",
+      "tags": ["vegetarian"],
+      "available": true
+    }
+  ]
+}

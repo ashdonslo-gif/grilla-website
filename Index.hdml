@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRILLA | Flame-Grilled Peri Peri & Burgers — West Bromwich</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0d0d0f;
+      color: #f4f4f5;
+    }
+    .font-display {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.04em;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-zinc-950 border-b border-zinc-800/80 text-xs py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-zinc-500"></span>
+        <span id="status-text" class="font-semibold text-zinc-300">Checking UK hours...</span>
+        <span class="hidden sm:inline text-zinc-600">|</span>
+        <span id="hours-label" class="hidden sm:inline text-zinc-400">Open Daily: 11:00 AM – 11:00 PM</span>
+      </div>
+      <div class="flex items-center gap-4 text-zinc-300">
+        <a id="top-address-link" href="https://maps.app.goo.gl/NENCtsXBz3oE69dy5" target="_blank" rel="noopener" class="hover:text-orange-400 transition">
+          2 Jowetts Ln, West Bromwich B71 2RA
+        </a>
+        <a id="top-phone-link" href="tel:+441215025000" class="font-bold text-orange-400 hover:text-orange-300 transition">
+          0121 502 5000
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-orange-500 to-red-600 text-white font-display text-2xl shadow-lg shadow-orange-600/20">G</span>
+        <span id="brand-name" class="font-display text-3xl tracking-wider text-white">GRILLA</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-zinc-300">
+        <a href="#menu" class="hover:text-orange-400 transition">Menu</a>
+        <a href="#about" class="hover:text-orange-400 transition">Why Grilla</a>
+        <a href="#location" class="hover:text-orange-400 transition">Location & Hours</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a id="nav-call-btn" href="tel:+441215025000" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-zinc-700 hover:border-orange-500 text-sm font-semibold text-zinc-200 transition">
+          Call Now
+        </a>
+        <button id="open-cart-btn" class="relative inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-orange-600 hover:bg-orange-500 text-white text-sm font-bold shadow-lg shadow-orange-600/25 transition">
+          <span>Order Box</span>
+          <span id="cart-count" class="px-2 py-0.5 text-xs rounded-full bg-zinc-950 text-orange-400 font-extrabold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-zinc-800/80 bg-gradient-to-b from-zinc-900 via-zinc-950 to-[#0d0d0f]">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(234,88,12,0.18),transparent_55%)]"></div>
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 relative z-10 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 text-xs font-bold uppercase tracking-wider">
+          West Bromwich • Fresh Off The Flame
+        </div>
+        <h1 class="font-display text-5xl sm:text-7xl leading-none text-white">
+          BOLD FLAME-GRILLED <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">PERI PERI & BURGERS</span>
+        </h1>
+        <p id="hero-tagline" class="text-zinc-400 text-base sm:text-lg max-w-xl leading-relaxed">
+          Marinated for 24 hours and flame-grilled to order right on Jowetts Lane. Build your collection or delivery order below in seconds.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="#menu" class="px-6 py-3.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm shadow-lg shadow-orange-600/25 transition">
+            Explore Full Menu
+          </a>
+          <a id="hero-directions-btn" href="https://maps.app.goo.gl/NENCtsXBz3oE69dy5" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-bold text-sm transition">
+            Get Directions
+          </a>
+        </div>
+        <div class="pt-4 flex flex-wrap gap-6 text-xs text-zinc-400 font-medium">
+          <div class="flex items-center gap-2">
+            <span class="text-orange-500 font-bold">✓</span> 100% Halal Flame-Grilled Meats
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-orange-500 font-bold">✓</span> Collection & Local Delivery
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-orange-500 font-bold">✓</span> Cooked Fresh To Order
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-5">
+        <div class="rounded-2xl bg-zinc-900/90 border border-zinc-800 p-6 shadow-2xl space-y-5">
+          <div class="flex items-center justify-between border-b border-zinc-800 pb-4">
+            <div>
+              <p class="text-xs uppercase tracking-wider text-orange-400 font-bold">House Favourites</p>
+              <h2 class="font-display text-2xl text-white mt-0.5">MOST ORDERED IN B71</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800 text-xs font-semibold text-zinc-300">Fast Prep</span>
+          </div>
+          <div id="featured-list" class="space-y-3">
+            <!-- Populated dynamically from menu.json -->
+          </div>
+          <a href="#menu" class="block text-center text-xs font-bold uppercase tracking-wider text-orange-400 hover:text-orange-300 pt-1">
+            View All Categories & Spice Levels →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section id="menu" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-widest text-orange-400">Freshly Prepared</p>
+        <h2 class="font-display text-4xl sm:text-5xl text-white mt-1">OUR MENU</h2>
+      </div>
+
+      <!-- Search & Tag Filters -->
+      <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+        <input
+          id="menu-search"
+          type="text"
+          placeholder="Search burgers, wings, fries..."
+          class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-orange-500"
+        />
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <button data-tag="all" class="tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-orange-600 text-white whitespace-nowrap">All Items</button>
+          <button data-tag="popular" class="tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 border border-zinc-800 text-zinc-300 hover:border-zinc-700 whitespace-nowrap">Popular</button>
+          <button data-tag="spicy" class="tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 border border-zinc-800 text-zinc-300 hover:border-zinc-700 whitespace-nowrap">Spicy</button>
+          <button data-tag="vegetarian" class="tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 border border-zinc-800 text-zinc-300 hover:border-zinc-700 whitespace-nowrap">Vegetarian</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Tabs -->
+    <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6 border-b border-zinc-800">
+      <!-- Populated dynamically from menu.json -->
+    </div>
+
+    <!-- Menu Grid -->
+    <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="col-span-full text-center py-12 text-zinc-400 text-sm">
+        Loading menu from <code class="text-orange-400">menu.json</code>...
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Highlights -->
+  <section id="about" class="border-y border-zinc-800/80 bg-zinc-950/60 py-14">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-zinc-900/70 border border-zinc-800">
+        <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center font-bold text-lg mb-4">01</div>
+        <h3 class="font-bold text-lg text-white mb-2">24-Hour Signature Marinade</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Every chicken cut is marinated overnight in herbs, garlic, and bird's eye chillies before hitting our open flame grill.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-zinc-900/70 border border-zinc-800">
+        <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center font-bold text-lg mb-4">02</div>
+        <h3 class="font-bold text-lg text-white mb-2">Smashed & Stacked Burgers</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Seared halal beef patties and tender flame-grilled fillets served in toasted brioche buns with house-made sauces.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-zinc-900/70 border border-zinc-800">
+        <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center font-bold text-lg mb-4">03</div>
+        <h3 class="font-bold text-lg text-white mb-2">Easy Collection & Delivery</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Conveniently located on Jowetts Lane in West Bromwich for quick walk-in pickup or hot doorstep delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Contact -->
+  <section id="location" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="rounded-2xl bg-zinc-900 border border-zinc-800 overflow-hidden grid md:grid-cols-12">
+      <div class="md:col-span-6 p-8 sm:p-10 space-y-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-orange-400">Find Us</p>
+          <h2 class="font-display text-4xl text-white mt-1">VISIT GRILLA WEST BROMWICH</h2>
+        </div>
+
+        <div class="space-y-4 text-sm">
+          <div>
+            <p class="text-zinc-500 font-semibold uppercase text-xs">Address</p>
+            <p id="footer-address" class="text-zinc-200 font-medium mt-0.5">2 Jowetts Ln, West Bromwich B71 2RA</p>
+          </div>
+          <div>
+            <p class="text-zinc-500 font-semibold uppercase text-xs">Telephone Orders</p>
+            <a id="footer-phone" href="tel:+441215025000" class="text-orange-400 hover:text-orange-300 font-bold text-base mt-0.5 inline-block">0121 502 5000</a>
+          </div>
+          <div>
+            <p class="text-zinc-500 font-semibold uppercase text-xs">Opening Hours</p>
+            <p id="footer-hours" class="text-zinc-200 font-medium mt-0.5">Monday – Sunday: 11:00 AM – 11:00 PM</p>
+          </div>
+          <div>
+            <p class="text-zinc-500 font-semibold uppercase text-xs">Services</p>
+            <p class="text-zinc-300 mt-0.5">Dine-In • Takeaway Collection • Local Delivery</p>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a id="footer-maps-btn" href="https://maps.app.goo.gl/NENCtsXBz3oE69dy5" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-sm font-bold transition">
+            Open in Google Maps
+          </a>
+          <a id="footer-call-btn" href="tel:+441215025000" class="px-5 py-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-bold transition">
+            Call Restaurant
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-6 min-h-[300px] bg-zinc-950 relative">
+        <iframe
+          title="GRILLA West Bromwich Map"
+          src="https://www.google.com/maps?q=2+Jowetts+Ln,+West+Bromwich+B71+2RA&output=embed"
+          class="w-full h-full min-h-[320px] border-0 opacity-90"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800/80 py-8 px-4 text-center text-xs text-zinc-500">
+    <p>© <span id="year"></span> GRILLA West Bromwich • 2 Jowetts Ln, West Bromwich B71 2RA • All rights reserved.</p>
+  </footer>
+
+  <!-- Slide-Over Order Drawer -->
+  <div id="cart-backdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-zinc-950 border-l border-zinc-800 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 border-b border-zinc-800 flex items-center justify-between">
+      <div>
+        <h3 class="font-display text-2xl text-white">YOUR ORDER SUMMARY</h3>
+        <p class="text-xs text-zinc-400">Build your order and copy or call it straight in</p>
+      </div>
+      <button id="close-cart-btn" class="w-9 h-9 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-300 font-bold">✕</button>
+    </div>
+
+    <!-- Collection / Delivery Toggle -->
+    <div class="p-4 border-b border-zinc-800 bg-zinc-900/50">
+      <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-zinc-950 border border-zinc-800">
+        <button id="mode-collection" class="py-2 rounded-lg text-xs font-bold bg-orange-600 text-white transition">Collection</button>
+        <button id="mode-delivery" class="py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition">Delivery (+£2.50)</button>
+      </div>
+    </div>
+
+    <!-- Cart Items -->
+    <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-3">
+      <p class="text-sm text-zinc-500 text-center py-12">Your order box is empty. Add items from the menu!</p>
+    </div>
+
+    <!-- Cart Totals & Actions -->
+    <div class="p-5 border-t border-zinc-800 bg-zinc-900/60 space-y-4">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-zinc-400">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">£0.00</span>
+        </div>
+        <div id="delivery-row" class="hidden flex justify-between text-zinc-400">
+          <span>Local Delivery Fee</span>
+          <span id="cart-delivery-fee">£2.50</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-white pt-1 border-t border-zinc-800">
+          <span>Estimated Total</span>
+          <span id="cart-total" class="text-orange-400">£0.00</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <button id="copy-order-btn" class="py-3 px-4 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold transition">
+          Copy Order Text
+        </button>
+        <a id="drawer-call-btn" href="tel:+441215025000" class="py-3 px-4 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold text-center transition">
+          Call to Order
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    let menuData = null;
+    let activeCategory = 'All';
+    let activeTag = 'all';
+    let searchQuery = '';
+    let cart = {};
+    let orderMode = 'collection';
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    async function initSite() {
+      try {
+        // Cache-busting query ensures updated prices show immediately
+        const response = await fetch(`menu.json?v=${Date.now()}`);
+        if (!response.ok) throw new Error('Could not load menu.json');
+        menuData = await response.json();
+        applyRestaurantDetails();
+        renderCategories();
+        renderFeatured();
+        renderMenu();
+        updateUKOpenStatus();
+      } catch (err) {
+        document.getElementById('menu-grid').innerHTML = `
+          <div class="col-span-full p-6 rounded-2xl bg-zinc-900 border border-orange-500/40 text-center space-y-2">
+            <p class="font-bold text-orange-400">Menu file could not be loaded locally</p>
+            <p class="text-xs text-zinc-400 max-w-md mx-auto">
+              Browsers block reading <code>menu.json</code> when double-clicking an HTML file directly from your folder. Once uploaded to GitHub & Netlify (or run via Live Server), the menu loads automatically.
+            </p>
+          </div>
+        `;
+      }
+    }
+
+    function applyRestaurantDetails() {
+      const r = menuData.restaurant;
+      document.title = `${r.name} | Flame-Grilled Peri Peri & Burgers — West Bromwich`;
+      document.getElementById('brand-name').textContent = r.name;
+      document.getElementById('hero-tagline').textContent = r.tagline;
+      document.getElementById('hours-label').textContent = r.hours.label;
+      document.getElementById('footer-hours').textContent = r.hours.label;
+
+      document.getElementById('top-address-link').textContent = r.address;
+      document.getElementById('top-address-link').href = r.mapsUrl;
+      document.getElementById('footer-address').textContent = r.address;
+      document.getElementById('hero-directions-btn').href = r.mapsUrl;
+      document.getElementById('footer-maps-btn').href = r.mapsUrl;
+
+      document.getElementById('top-phone-link').textContent = r.phoneDisplay;
+      document.getElementById('top-phone-link').href = `tel:${r.phoneHref}`;
+      document.getElementById('nav-call-btn').href = `tel:${r.phoneHref}`;
+      document.getElementById('footer-phone').textContent = r.phoneDisplay;
+      document.getElementById('footer-phone').href = `tel:${r.phoneHref}`;
+      document.getElementById('footer-call-btn').href = `tel:${r.phoneHref}`;
+      document.getElementById('drawer-call-btn').href = `tel:${r.phoneHref}`;
+
+      const fee = r.deliveryFee.toFixed(2);
+      document.getElementById('mode-delivery').textContent = `Delivery (+£${fee})`;
+      document.getElementById('cart-delivery-fee').textContent = `£${fee}`;
+    }
+
+    function updateUKOpenStatus() {
+      const dot = document.getElementById('status-dot');
+      const text = document.getElementById('status-text');
+      const hours = menuData?.restaurant?.hours || { openHour: 11, openMinute: 0, closeHour: 23, closeMinute: 0 };
+
+      const ukNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/London' }));
+      const currentMins = ukNow.getHours() * 60 + ukNow.getMinutes();
+      const openMins = hours.openHour * 60 + hours.openMinute;
+      const closeMins = hours.closeHour * 60 + hours.closeMinute;
+
+      if (currentMins >= openMins && currentMins < closeMins) {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse';
+        text.textContent = 'Open Now in West Bromwich';
+        text.className = 'font-semibold text-emerald-400';
+      } else {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-red-500';
+        text.textContent = 'Currently Closed • Opens at 11:00 AM';
+        text.className = 'font-semibold text-red-400';
+      }
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('category-tabs');
+      container.innerHTML = menuData.categories.map(cat => {
+        const isActive = cat === activeCategory;
+        return `
+          <button
+            onclick="selectCategory('${cat.replace(/'/g, "\\'")}')"
+            class="px-4 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+              isActive
+                ? 'bg-orange-600 text-white shadow-md shadow-orange-600/25'
+                : 'bg-zinc-900 text-zinc-300 hover:bg-zinc-800 border border-zinc-800'
+            }">
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderMenu();
+    }
+
+    function renderFeatured() {
+      const featured = menuData.items.filter(i => i.available !== false && i.tags?.includes('popular')).slice(0, 4);
+      document.getElementById('featured-list').innerHTML = featured.map(item => `
+        <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-zinc-950/80 border border-zinc-800/80">
+          <div>
+            <p class="font-bold text-sm text-white">${item.name}</p>
+            <p class="text-xs text-zinc-400">${item.category}</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="font-extrabold text-sm text-orange-400">£${Number(item.price).toFixed(2)}</span>
+            <button onclick="addToCart('${item.id}')" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-orange-600 text-white text-xs font-bold transition">+ Add</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const filtered = menuData.items.filter(item => {
+        if (item.available === false) return false;
+        const matchesCat = activeCategory === 'All' || item.category === activeCategory;
+        const matchesTag = activeTag === 'all' || (item.tags && item.tags.includes(activeTag));
+        const q = searchQuery.toLowerCase();
+        const matchesSearch = !q || item.name.toLowerCase().includes(q) || item.description.toLowerCase().includes(q);
+        return matchesCat && matchesTag && matchesSearch;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p class="col-span-full text-center py-12 text-zinc-500 text-sm">No menu items match your filter.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const badges = (item.tags || []).map(tag => {
+          if (tag === 'popular') return `<span class="px-2 py-0.5 rounded bg-orange-500/15 text-orange-400 text-[10px] font-bold uppercase">Popular</span>`;
+          if (tag === 'spicy') return `<span class="px-2 py-0.5 rounded bg-red-500/15 text-red-400 text-[10px] font-bold uppercase">Spicy</span>`;
+          if (tag === 'vegetarian') return `<span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[10px] font-bold uppercase">Veg</span>`;
+          return '';
+        }).join('');
+
+        return `
+          <div class="rounded-2xl bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 p-5 flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider">${item.category}</span>
+                <div class="flex gap-1.5">${badges}</div>
+              </div>
+              <h3 class="font-bold text-base text-white">${item.name}</h3>
+              <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">${item.description}</p>
+            </div>
+            <div class="pt-5 mt-4 border-t border-zinc-800/80 flex items-center justify-between">
+              <span class="font-extrabold text-lg text-white">£${Number(item.price).toFixed(2)}</span>
+              <button onclick="addToCart('${item.id}')" class="px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold transition">
+                + Add to Order
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Search & Tag listeners
+    document.getElementById('menu-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderMenu();
+    });
+
+    document.querySelectorAll('.tag-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTag = btn.dataset.tag;
+        document.querySelectorAll('.tag-btn').forEach(b => {
+          b.className = 'tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-zinc-900 border border-zinc-800 text-zinc-300 hover:border-zinc-700 whitespace-nowrap';
+        });
+        btn.className = 'tag-btn px-3 py-2 rounded-xl text-xs font-bold bg-orange-600 text-white whitespace-nowrap';
+        renderMenu();
+      });
+    });
+
+    // Cart Logic
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      updateCartUI();
+      openCart();
+    }
+
+    function changeQty(id, delta) {
+      cart[id] = (cart[id] || 0) + delta;
+      if (cart[id] <= 0) delete cart[id];
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const entries = Object.entries(cart);
+      const totalQty = entries.reduce((sum, [, qty]) => sum + qty, 0);
+      document.getElementById('cart-count').textContent = totalQty;
+
+      const listEl = document.getElementById('cart-items');
+      if (!entries.length) {
+        listEl.innerHTML = `<p class="text-sm text-zinc-500 text-center py-12">Your order box is empty. Add items from the menu!</p>`;
+        document.getElementById('cart-subtotal').textContent = '£0.00';
+        document.getElementById('cart-total').textContent = '£0.00';
+        return;
+      }
+
+      let subtotal = 0;
+      listEl.innerHTML = entries.map(([id, qty]) => {
+        const item = menuData.items.find(i => i.id === id);
+        if (!item) return '';
+        const lineTotal = item.price * qty;
+        subtotal += lineTotal;
+        return `
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-zinc-900 border border-zinc-800">
+            <div>
+              <p class="font-bold text-sm text-white">${item.name}</p>
+              <p class="text-xs text-orange-400 font-semibold">£${lineTotal.toFixed(2)}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-sm">-</button>
+              <span class="w-5 text-center text-xs font-bold">${qty}</span>
+              <button onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-sm">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const deliveryFee = orderMode === 'delivery' ? (menuData.restaurant.deliveryFee || 2.50) : 0;
+      const total = subtotal + deliveryFee;
+
+      document.getElementById('cart-subtotal').textContent = `£${subtotal.toFixed(2)}`;
+      document.getElementById('delivery-row').classList.toggle('hidden', orderMode !== 'delivery');
+      document.getElementById('cart-total').textContent = `£${total.toFixed(2)}`;
+    }
+
+    // Drawer Controls
+    const drawer = document.getElementById('cart-drawer');
+    const backdrop = document.getElementById('cart-backdrop');
+
+    function openCart() {
+      backdrop.classList.remove('hidden');
+      drawer.classList.remove('translate-x-full');
+    }
+    function closeCart() {
+      backdrop.classList.add('hidden');
+      drawer.classList.add('translate-x-full');
+    }
+
+    document.getElementById('open-cart-btn').addEventListener('click', openCart);
+    document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+    backdrop.addEventListener('click', closeCart);
+
+    document.getElementById('mode-collection').addEventListener('click', () => {
+      orderMode = 'collection';
+      document.getElementById('mode-collection').className = 'py-2 rounded-lg text-xs font-bold bg-orange-600 text-white transition';
+      document.getElementById('mode-delivery').className = 'py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition';
+      updateCartUI();
+    });
+
+    document.getElementById('mode-delivery').addEventListener('click', () => {
+      orderMode = 'delivery';
+      document.getElementById('mode-delivery').className = 'py-2 rounded-lg text-xs font-bold bg-orange-600 text-white transition';
+      document.getElementById('mode-collection').className = 'py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition';
+      updateCartUI();
+    });
+
+    document.getElementById('copy-order-btn').addEventListener('click', () => {
+      const entries = Object.entries(cart);
+      if (!entries.length) return;
+      const lines = entries.map(([id, qty]) => {
+        const item = menuData.items.find(i => i.id === id);
+        return `${qty}x ${item.name} (£${(item.price * qty).toFixed(2)})`;
+      });
+      const summary = `GRILLA West Bromwich Order (${orderMode.toUpperCase()}):\n` +
+        lines.join('\n') +
+        `\nTotal: ${document.getElementById('cart-total').textContent}`;
+      navigator.clipboard.writeText(summary);
+      const btn = document.getElementById('copy-order-btn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => btn.textContent = 'Copy Order Text', 2000);
+    });
+
+    initSite();
+  </script>
+</body>
+</html>
