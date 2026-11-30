@@ -1,0 +1,4 @@
+# Static site: plain HTML + menu.json, no framework or build step.
+[build]
+  publish = "."
+  command = ""
